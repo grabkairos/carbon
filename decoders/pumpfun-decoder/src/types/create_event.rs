@@ -10,4 +10,6 @@ pub struct CreateEvent {
     pub mint: solana_pubkey::Pubkey,
     pub bonding_curve: solana_pubkey::Pubkey,
     pub user: solana_pubkey::Pubkey,
+    pub creator: solana_pubkey::Pubkey,
+    pub timestamp: i64,
 }
